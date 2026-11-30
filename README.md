@@ -26,3 +26,11 @@
 - [Практическая работа № 8](./practice-08/README.md)
 
 - [Практическая работа № 9](./practice-09/README.md)
+
+- [Практическая работа № 10](./practice-10/README.md)
+
+- [Практическая работа № 11](./practice-11/README.md)
+
+- [Практическая работа № 12](./practice-12/README.md)
+
+- [Контрольная работа № 4](./control-04/README.md)

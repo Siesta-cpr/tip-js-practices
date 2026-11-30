@@ -1,0 +1,6 @@
+{
+  "title": "Сборщик SQL из ПР12",
+  "command": "node practice-12/examples/query-debug.js",
+  "output": "Фильтр: {\"completed\":false}\nSQL: SELECT id, title, completed, priority, category_id AS \"categoryId\" FROM public.tasks WHERE completed = $1 ORDER BY id\nПараметры: [false]\n",
+  "executedAt": "2026-11-30T12:03:42.554Z"
+}

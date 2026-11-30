@@ -1,0 +1,6 @@
+{
+  "title": "Тесты сохранения в PostgreSQL",
+  "command": "DATABASE_URL=<учебная база kr4_tasks> npm run check:db",
+  "output": "\n> tip-practice-12@1.0.0 check:db\n> node --env-file-if-exists=.env --test checks/database.test.js\n\n.env not found. Continuing without it.\n✔ полный CRUD сохраняется в PostgreSQL (10.421125ms)\n✔ обновление задачи сохраняется после нового подключения к PostgreSQL (7.211625ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 64.195\n.env not found. Continuing without it.\n",
+  "executedAt": "2026-11-30T12:03:48.575Z"
+}
