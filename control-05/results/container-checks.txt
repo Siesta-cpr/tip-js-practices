@@ -1,0 +1,3 @@
+PASS: созданная задача сохранена после docker compose restart api
+PASS: при остановленной БД liveness=200, readiness=503
+PASS: после запуска БД readiness восстановлен до 200

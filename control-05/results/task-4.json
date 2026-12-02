@@ -1,0 +1,6 @@
+{
+  "title": "КР5. Healthcheck и JSON-журнал контейнера",
+  "command": "GET http://127.0.0.1:5505/api/health (HTTP fetch)\ndocker compose logs --no-color --tail=100 api",
+  "output": "HTTP 200\nX-Request-Id: 8579350a-13a7-4625-9c62-3fb2b3b226be\n{\n  \"status\": \"ok\",\n  \"uptime\": 116.039490011,\n  \"memory\": {\n    \"rss\": 75145216,\n    \"heapTotal\": 11350016,\n    \"heapUsed\": 9801400,\n    \"external\": 2711074,\n    \"arrayBuffers\": 211727\n  }\n}\n\nJSON-запись из docker compose logs:\n{\n  \"requestId\": \"8579350a-13a7-4625-9c62-3fb2b3b226be\",\n  \"method\": \"GET\",\n  \"path\": \"/api/health\",\n  \"status\": 200,\n  \"durationMs\": 1.0974159999896074,\n  \"timestamp\": \"2026-12-02T10:12:30.403Z\",\n  \"level\": \"info\",\n  \"event\": \"http_request\"\n}",
+  "executedAt": "2026-12-02T10:12:30.521Z"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "КР5. Откат SQL-транзакции",
+  "command": "node practice-13/examples/transaction.js\nDATABASE_URL задан для отдельной базы kr5_test",
+  "output": "BEGIN\nUPDATE 1: первая операция выполнена внутри транзакции\nERROR SQLSTATE 23514; ROLLBACK\nДо: Подготовить модель задач\nПосле: Подготовить модель задач\nPASS: первая операция полностью отменена\n",
+  "executedAt": "2026-12-02T10:06:41.200Z"
+}
